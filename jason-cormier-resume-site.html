@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jason Cormier | Customer Service Resume</title>
+  <meta name="description" content="Professional resume website for Jason Cormier, featuring customer service, reservations, billing support, and remote-work experience.">
+  <meta property="og:title" content="Jason Cormier | Customer Service Resume">
+  <meta property="og:description" content="Professional resume website highlighting remote-ready customer service, reservations, billing, and sales experience.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&f[]=zodiak@400,700&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="light"] {
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+      --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
+      --text-3xl: clamp(2.5rem, 1rem + 4vw, 5rem);
+
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-5: 1.25rem;
+      --space-6: 1.5rem;
+      --space-8: 2rem;
+      --space-10: 2.5rem;
+      --space-12: 3rem;
+      --space-16: 4rem;
+      --space-20: 5rem;
+      --space-24: 6rem;
+      --space-32: 8rem;
+
+      --color-bg: #f7f6f2;
+      --color-surface: #f9f8f5;
+      --color-surface-2: #fbfbf9;
+      --color-surface-offset: #f3f0ec;
+      --color-surface-dynamic: #e6e4df;
+      --color-divider: #dcd9d5;
+      --color-border: #d4d1ca;
+      --color-text: #28251d;
+      --color-text-muted: #6d6b65;
+      --color-text-faint: #9f9b93;
+      --color-text-inverse: #f9f8f4;
+      --color-primary: #01696f;
+      --color-primary-hover: #0c4e54;
+      --color-primary-active: #0f3638;
+      --color-primary-highlight: #cedcd8;
+      --radius-sm: 0.375rem;
+      --radius-md: 0.5rem;
+      --radius-lg: 0.75rem;
+      --radius-xl: 1rem;
+      --radius-full: 9999px;
+      --transition-interactive: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-sm: 0 1px 2px oklch(0.2 0.01 80 / 0.06);
+      --shadow-md: 0 4px 12px oklch(0.2 0.01 80 / 0.08);
+      --shadow-lg: 0 12px 32px oklch(0.2 0.01 80 / 0.12);
+      --content-default: 1100px;
+      --content-wide: 1240px;
+      --font-display: 'Zodiak', Georgia, serif;
+      --font-body: 'Satoshi', Inter, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --color-bg: #171614;
+      --color-surface: #1c1b19;
+      --color-surface-2: #201f1d;
+      --color-surface-offset: #1d1c1a;
+      --color-surface-dynamic: #2d2c2a;
+      --color-divider: #262523;
+      --color-border: #393836;
+      --color-text: #e2dfd9;
+      --color-text-muted: #b5b0a8;
+      --color-text-faint: #7a766f;
+      --color-text-inverse: #1c1b19;
+      --color-primary: #4f98a3;
+      --color-primary-hover: #67aab4;
+      --color-primary-active: #1a626b;
+      --color-primary-highlight: #313b3b;
+      --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.2);
+      --shadow-md: 0 4px 12px oklch(0 0 0 / 0.3);
+      --shadow-lg: 0 12px 32px oklch(0 0 0 / 0.4);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme]) {
+        --color-bg: #171614;
+        --color-surface: #1c1b19;
+        --color-surface-2: #201f1d;
+        --color-surface-offset: #1d1c1a;
+        --color-surface-dynamic: #2d2c2a;
+        --color-divider: #262523;
+        --color-border: #393836;
+        --color-text: #e2dfd9;
+        --color-text-muted: #b5b0a8;
+        --color-text-faint: #7a766f;
+        --color-text-inverse: #1c1b19;
+        --color-primary: #4f98a3;
+        --color-primary-hover: #67aab4;
+        --color-primary-active: #1a626b;
+        --color-primary-highlight: #313b3b;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      -moz-text-size-adjust: none;
+      -webkit-text-size-adjust: none;
+      text-size-adjust: none;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      scroll-behavior: smooth;
+      scroll-padding-top: 6rem;
+    }
+    body {
+      min-height: 100dvh;
+      line-height: 1.6;
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      color: var(--color-text);
+      background:
+        radial-gradient(circle at top right, color-mix(in oklab, var(--color-primary) 12%, transparent), transparent 30%),
+        linear-gradient(180deg, var(--color-bg) 0%, var(--color-surface) 100%);
+      overflow-x: hidden;
+    }
+    img, picture, video, canvas, svg { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    h1, h2, h3 { text-wrap: balance; line-height: 1.05; }
+    p, li { text-wrap: pretty; }
+    ul { list-style: none; }
+    ::selection { background: color-mix(in oklab, var(--color-primary) 25%, transparent); }
+    :focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; border-radius: var(--radius-sm); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    .skip-link {
+      position: absolute;
+      left: var(--space-4);
+      top: -3rem;
+      background: var(--color-primary);
+      color: var(--color-text-inverse);
+      padding: var(--space-3) var(--space-4);
+      border-radius: var(--radius-full);
+      z-index: 999;
+    }
+    .skip-link:focus { top: var(--space-4); }
+
+    .site-shell {
+      width: min(calc(100% - 2rem), var(--content-wide));
+      margin-inline: auto;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in oklab, var(--color-bg) 84%, transparent);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid color-mix(in oklab, var(--color-text) 10%, transparent);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .header--hidden { transform: translateY(-100%); }
+    .header--scrolled { box-shadow: var(--shadow-sm); }
+    .nav {
+      min-height: 4.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .brand-mark {
+      width: 2.25rem;
+      height: 2.25rem;
+      padding: 0.35rem;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--color-primary), color-mix(in oklab, var(--color-primary) 55%, var(--color-surface)));
+      color: var(--color-text-inverse);
+      box-shadow: var(--shadow-sm);
+      flex: none;
+    }
+    .nav-links {
+      display: none;
+      gap: var(--space-5);
+      align-items: center;
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+    }
+    .nav-links a {
+      position: relative;
+      padding-block: var(--space-2);
+    }
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1px;
+      background: var(--color-primary);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition-interactive);
+    }
+    .nav-links a:hover::after,
+    .nav-links a.is-active::after { transform: scaleX(1); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+    }
+    .theme-toggle,
+    .resume-link {
+      min-width: 44px;
+      min-height: 44px;
+      border-radius: var(--radius-full);
+      border: 1px solid color-mix(in oklab, var(--color-text) 10%, transparent);
+      background: color-mix(in oklab, var(--color-surface) 92%, transparent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform var(--transition-interactive), background var(--transition-interactive), border-color var(--transition-interactive);
+    }
+    .resume-link {
+      padding-inline: var(--space-4);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--color-text);
+    }
+    .theme-toggle:hover,
+    .resume-link:hover,
+    .contact-card a:hover,
+    .primary-button:hover,
+    .secondary-button:hover { transform: translateY(-1px); }
+
+    main { padding-bottom: var(--space-20); }
+
+    .hero {
+      min-height: calc(100dvh - 4.75rem);
+      display: grid;
+      align-items: center;
+      padding-block: clamp(var(--space-12), 10vw, var(--space-24));
+    }
+    .hero-grid {
+      display: grid;
+      gap: var(--space-8);
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      padding: var(--space-2) var(--space-3);
+      border-radius: var(--radius-full);
+      background: color-mix(in oklab, var(--color-primary) 10%, var(--color-surface));
+      color: var(--color-primary);
+      font-size: var(--text-xs);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: var(--space-4);
+    }
+    .hero-copy h1 {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 6vw, 5.75rem);
+      margin-bottom: var(--space-4);
+      max-width: 10ch;
+    }
+    .hero-copy .lead {
+      font-size: var(--text-lg);
+      color: var(--color-text-muted);
+      max-width: 36ch;
+      margin-bottom: var(--space-6);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-bottom: var(--space-8);
+    }
+    .primary-button,
+    .secondary-button {
+      min-height: 48px;
+      padding: 0.9rem 1.2rem;
+      border-radius: var(--radius-full);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      transition: transform var(--transition-interactive), background var(--transition-interactive), border-color var(--transition-interactive), color var(--transition-interactive);
+    }
+    .primary-button {
+      background: var(--color-primary);
+      color: var(--color-text-inverse);
+      box-shadow: var(--shadow-md);
+    }
+    .primary-button:hover { background: var(--color-primary-hover); }
+    .secondary-button {
+      border: 1px solid color-mix(in oklab, var(--color-text) 12%, transparent);
+      background: color-mix(in oklab, var(--color-surface) 94%, transparent);
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-3);
+      max-width: 34rem;
+    }
+    .metric {
+      padding: var(--space-4);
+      border-radius: var(--radius-lg);
+      background: color-mix(in oklab, var(--color-surface-2) 92%, transparent);
+      border: 1px solid color-mix(in oklab, var(--color-text) 8%, transparent);
+      box-shadow: var(--shadow-sm);
+    }
+    .metric strong {
+      display: block;
+      font-size: var(--text-xl);
+      font-weight: 900;
+      color: var(--color-primary);
+    }
+    .metric span {
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .hero-panel {
+      position: relative;
+      padding: clamp(var(--space-6), 4vw, var(--space-10));
+      border-radius: calc(var(--radius-xl) + 0.25rem);
+      background: linear-gradient(180deg, color-mix(in oklab, var(--color-surface) 92%, transparent), color-mix(in oklab, var(--color-surface-offset) 96%, transparent));
+      border: 1px solid color-mix(in oklab, var(--color-text) 10%, transparent);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .hero-panel::before {
+      content: "";
+      position: absolute;
+      inset: auto -10% 58% 35%;
+      height: 14rem;
+      background: radial-gradient(circle, color-mix(in oklab, var(--color-primary) 28%, transparent), transparent 68%);
+      z-index: -1;
+      pointer-events: none;
+    }
+    .panel-label {
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: var(--space-4);
+    }
+    .summary-card {
+      padding: var(--space-5);
+      border-radius: var(--radius-lg);
+      background: color-mix(in oklab, var(--color-surface-2) 94%, transparent);
+      border: 1px solid color-mix(in oklab, var(--color-text) 8%, transparent);
+      margin-bottom: var(--space-5);
+    }
+    .summary-card h2 {
+      font-size: var(--text-lg);
+      margin-bottom: var(--space-2);
+    }
+    .summary-card p {
+      color: var(--color-text-muted);
+      max-width: 48ch;
+    }
+    .quick-facts {
+      display: grid;
+      gap: var(--space-3);
+    }
+    .fact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      padding-bottom: var(--space-3);
+      border-bottom: 1px solid color-mix(in oklab, var(--color-text) 8%, transparent);
+      font-size: var(--text-sm);
+    }
+    .fact-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .fact-row span:first-child { color: var(--color-text-muted); }
+    .fact-row span:last-child { text-align: right; font-weight: 700; }
+
+    .scroll-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      margin-top: var(--space-8);
+      color: var(--color-text-muted);
+      font-size: var(--text-xs);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .scroll-indicator svg { animation: floatY 1.8s ease-in-out infinite; }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(5px); }
+    }
+
+    .section {
+      padding-block: clamp(var(--space-12), 8vw, var(--space-24));
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 900px;
+    }
+    .section-head {
+      display: grid;
+      gap: var(--space-4);
+      margin-bottom: var(--space-8);
+    }
+    .section-head h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-2xl);
+      max-width: 14ch;
+    }
+    .section-head p {
+      color: var(--color-text-muted);
+      max-width: 60ch;
+    }
+
+    .split-layout {
+      display: grid;
+      gap: var(--space-6);
+    }
+    .card-surface {
+      padding: clamp(var(--space-5), 3vw, var(--space-8));
+      border-radius: var(--radius-xl);
+      background: color-mix(in oklab, var(--color-surface) 94%, transparent);
+      border: 1px solid color-mix(in oklab, var(--color-text) 8%, transparent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .skills-grid {
+      display: grid;
+      gap: var(--space-4);
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .skill-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      padding: var(--space-2) var(--space-3);
+      border-radius: var(--radius-full);
+      background: color-mix(in oklab, var(--color-primary) 10%, var(--color-surface));
+      color: var(--color-primary);
+      font-size: var(--text-xs);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: var(--space-3);
+    }
+    .skill-card h3,
+    .timeline-card h3,
+    .contact-card h3,
+    .education-card h3 {
+      font-size: var(--text-lg);
+      margin-bottom: var(--space-2);
+    }
+    .skill-card p,
+    .timeline-card p,
+    .education-card p { color: var(--color-text-muted); }
+
+    .timeline {
+      display: grid;
+      gap: var(--space-4);
+    }
+    .timeline-card {
+      position: relative;
+      padding: clamp(var(--space-5), 3vw, var(--space-8));
+      border-radius: var(--radius-xl);
+      background: color-mix(in oklab, var(--color-surface-2) 94%, transparent);
+      border: 1px solid color-mix(in oklab, var(--color-text) 8%, transparent);
+      box-shadow: var(--shadow-sm);
+    }
+    .timeline-card::before {
+      content: "";
+      position: absolute;
+      left: var(--space-4);
+      top: var(--space-5);
+      bottom: var(--space-5);
+      width: 1px;
+      background: color-mix(in oklab, var(--color-primary) 30%, var(--color-divider));
+      opacity: 0.8;
+    }
+    .timeline-inner {
+      padding-left: clamp(var(--space-6), 3vw, var(--space-8));
+    }
+    .timeline-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2) var(--space-4);
+      margin-bottom: var(--space-3);
+      font-size: var(--text-xs);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-text-muted);
+    }
+    .timeline-card ul {
+      margin-top: var(--space-4);
+      display: grid;
+      gap: var(--space-3);
+    }
+    .timeline-card li {
+      position: relative;
+      padding-left: var(--space-4);
+      color: var(--color-text-muted);
+    }
+    .timeline-card li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.7em;
+      width: 0.45rem;
+      height: 0.45rem;
+      border-radius: 50%;
+      background: var(--color-primary);
+    }
+
+    .contact-grid {
+      display: grid;
+      gap: var(--space-4);
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .contact-card a,
+    .contact-card span {
+      display: block;
+      margin-top: var(--space-2);
+      color: var(--color-text-muted);
+      word-break: break-word;
+    }
+
+    .footer {
+      padding-block: var(--space-8);
+      border-top: 1px solid color-mix(in oklab, var(--color-text) 8%, transparent);
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 700ms cubic-bezier(0.16, 1, 0.3, 1), transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (min-width: 840px) {
+      .nav-links { display: flex; }
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+      }
+      .split-layout {
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+        align-items: start;
+      }
+      .section-head {
+        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+        align-items: end;
+      }
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .resume-link { display: none; }
+      .hero { min-height: auto; }
+      .metrics { grid-template-columns: 1fr; max-width: none; }
+      .fact-row { flex-direction: column; align-items: flex-start; }
+      .hero-copy h1 { max-width: 12ch; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="header" id="top">
+    <div class="site-shell nav">
+      <a class="brand" href="#top" aria-label="Jason Cormier home">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2.5"></circle>
+          <path d="M30 15c-2.9-1.9-7.6-2.2-11 .2-3 2.2-4.7 5.7-4.7 9.7 0 6.5 4.8 10.9 11.3 10.9 3.6 0 6.7-1.1 8.9-3.5" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+          <path d="M31.8 18.5v13.2" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+        </svg>
+        <span>Jason Cormier</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="resume-link" href="mailto:anon011235813@outlook.com">Email Jason</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="site-shell hero-grid">
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow">Remote-ready customer service professional</span>
+          <h1>Clear communication. Calm support. Reliable results.</h1>
+          <p class="lead">Jason Cormier brings 15+ years of experience across reservations, billing, customer inquiries, sales support, and high-volume service environments.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#contact">Contact</a>
+            <a class="secondary-button" href="#experience">View experience</a>
+          </div>
+          <div class="metrics" aria-label="Career highlights">
+            <article class="metric">
+              <strong>15+</strong>
+              <span>Years in service roles</span>
+            </article>
+            <article class="metric">
+              <strong>Remote</strong>
+              <span>Independent workflow</span>
+            </article>
+            <article class="metric">
+              <strong>High-volume</strong>
+              <span>Calls, bookings, and support</span>
+            </article>
+          </div>
+          <div class="scroll-indicator" aria-hidden="true">
+            <span>Scroll</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg>
+          </div>
+        </div>
+
+        <aside class="hero-panel" data-reveal>
+          <p class="panel-label">Profile snapshot</p>
+          <section class="summary-card">
+            <h2>Professional summary</h2>
+            <p>Self-motivated professional with a strong history of handling inbound and outbound support, processing bookings and updates accurately, resolving issues with empathy, and maintaining quality standards while working independently.</p>
+          </section>
+          <div class="quick-facts">
+            <div class="fact-row"><span>Location</span><span>Fredericton, NB</span></div>
+            <div class="fact-row"><span>Specialties</span><span>Customer support, reservations, billing, sales</span></div>
+            <div class="fact-row"><span>Email</span><span>anon011235813@outlook.com</span></div>
+            <div class="fact-row"><span>Phone</span><span>1-506-470-1573</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="site-shell split-layout">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">About</span>
+            <h2>A professional profile built for service-driven remote work.</h2>
+          </div>
+          <p>His background combines customer-facing communication, order and reservation accuracy, account support, and steady performance under pressure. That mix makes this profile a strong fit for customer service representative, reservation specialist, booking support, billing support, and call center roles.</p>
+        </div>
+        <div class="card-surface" data-reveal>
+          <span class="skill-chip">Strengths</span>
+          <p>Jason has worked across hotel reservations, customs processing, internet and billing support, medical plan inquiries, rental bookings, outbound promotions, and operational support. The common thread is dependable communication, fast system navigation, and the ability to keep interactions accurate, calm, and professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="site-shell">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Core skills</span>
+            <h2>Practical strengths that translate well online and on the phone.</h2>
+          </div>
+          <p>The site highlights the kinds of skills hiring managers scan for quickly: communication, accuracy, empathy, systems confidence, and consistent follow-through in high-volume customer environments.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="card-surface skill-card" data-reveal>
+            <span class="skill-chip">Support</span>
+            <h3>Customer communication</h3>
+            <p>Inbound and outbound phone support, email communication, issue resolution, active listening, and account assistance.</p>
+          </article>
+          <article class="card-surface skill-card" data-reveal>
+            <span class="skill-chip">Bookings</span>
+            <h3>Reservations and order handling</h3>
+            <p>Hotel reservations, rental bookings, availability checks, order updates, confirmations, quotes, and policy explanations.</p>
+          </article>
+          <article class="card-surface skill-card" data-reveal>
+            <span class="skill-chip">Accounts</span>
+            <h3>Billing and account support</h3>
+            <p>Billing inquiries, account updates, documentation review, transaction support, and detail-focused record maintenance.</p>
+          </article>
+          <article class="card-surface skill-card" data-reveal>
+            <span class="skill-chip">Remote work</span>
+            <h3>Independent performance</h3>
+            <p>Self-management, Windows and MS Office familiarity, multi-system navigation, and reliable work habits in remote-ready roles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="site-shell">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Experience</span>
+            <h2>Work history centered on service, accuracy, and high-volume workflows.</h2>
+          </div>
+          <p>The timeline is designed for easy scrolling on desktop and mobile, with each role separated into a clean card so employers can scan responsibilities and relevance without digging through a dense block of text.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card" data-reveal>
+            <div class="timeline-inner">
+              <div class="timeline-meta">
+                <span>June 2023 – December 2024</span>
+                <span>Minto, NB</span>
+              </div>
+              <h3>Reservation Agent · Cloud5 Communications</h3>
+              <p>Worked on accounts including Thing5 for Trump International and Design Hotels, serving as a primary contact for reservation support.</p>
+              <ul>
+                <li>Managed high-volume inbound calls to book, modify, and confirm hotel reservations across North America and international properties.</li>
+                <li>Verified vacancies and updated systems in real time while explaining rates, amenities, policies, and quote details.</li>
+                <li>Handled guest concerns with empathy and documented interactions to support performance and quality expectations.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-card" data-reveal>
+            <div class="timeline-inner">
+              <div class="timeline-meta">
+                <span>November 2012 – July 2018</span>
+                <span>Fredericton, NB</span>
+              </div>
+              <h3>Customs Broker · UPS Canada</h3>
+              <p>Handled documentation and clearance-related communication in a detail-sensitive logistics environment.</p>
+              <ul>
+                <li>Processed high-volume customer documentation with strong accuracy and compliance.</li>
+                <li>Coordinated clearances and communicated updates clearly to clients and stakeholders.</li>
+                <li>Reduced delays by classifying goods with HTS codes and resolving discrepancies proactively.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-card" data-reveal>
+            <div class="timeline-inner">
+              <div class="timeline-meta">
+                <span>Pre-2012</span>
+                <span>Fredericton, NB</span>
+              </div>
+              <h3>Customer Service Agent · Inbound Roles</h3>
+              <p>Delivered support across Barrett Xplornet, Accenture Inc., and Cendant Canada Inc. in billing, technical support, medical plans, and rental bookings.</p>
+              <ul>
+                <li>Answered questions, updated accounts, processed transactions, and resolved common service issues.</li>
+                <li>Provided service quotes, verified details, and supported upsell opportunities using phone and system-based workflows.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-card" data-reveal>
+            <div class="timeline-inner">
+              <div class="timeline-meta">
+                <span>Pre-2012</span>
+                <span>Fredericton, NB</span>
+              </div>
+              <h3>Sales Agent · Connect North America</h3>
+              <p>Promoted Verizon phone services through outbound sales communication.</p>
+              <ul>
+                <li>Contacted prospects, explained package benefits, confirmed orders, and maintained CRM records.</li>
+                <li>Supported sales through persuasive communication and accurate data entry.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-card" data-reveal>
+            <div class="timeline-inner">
+              <div class="timeline-meta">
+                <span>September 2010 – October 2012</span>
+                <span>Minto, NB</span>
+              </div>
+              <h3>Janitor / Labourer · Sprucegrove Building Cleaners / NB Power</h3>
+              <p>Maintained safe and clean work environments with a strong focus on consistency, detail, and independent work habits.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="site-shell split-layout">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Education</span>
+            <h2>Foundational education with years of real-world experience.</h2>
+          </div>
+          <p>The academic section stays simple and professional, keeping the emphasis on the work history that matters most for current customer service hiring.</p>
+        </div>
+        <article class="card-surface education-card" data-reveal>
+          <span class="skill-chip">Education</span>
+          <h3>High School Diploma</h3>
+          <p>Minto Memorial High School · Minto, NB · 1999</p>
+          <p style="margin-top: var(--space-3);">Additional post-secondary training is noted, while the overall page keeps attention on practical experience and transferable strengths.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="site-shell">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Contact</span>
+            <h2>Simple contact options for recruiters and hiring teams.</h2>
+          </div>
+          <p>This closing section gives employers direct ways to reach out while preserving a polished, businesslike presentation across desktop and mobile devices.</p>
+        </div>
+        <div class="contact-grid">
+          <article class="card-surface contact-card" data-reveal>
+            <span class="skill-chip">Email</span>
+            <h3>Direct message</h3>
+            <a href="mailto:anon011235813@outlook.com">anon011235813@outlook.com</a>
+          </article>
+          <article class="card-surface contact-card" data-reveal>
+            <span class="skill-chip">Phone</span>
+            <h3>Call</h3>
+            <a href="tel:15064701573">1-506-470-1573</a>
+          </article>
+          <article class="card-surface contact-card" data-reveal>
+            <span class="skill-chip">Location</span>
+            <h3>Based in New Brunswick</h3>
+            <span>Fredericton, NB E3A 2P2</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="site-shell footer-inner">
+      <p>Jason Cormier · Customer Service, Reservations, Billing Support, and Remote-Ready Work</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector('[data-theme-toggle]');
+      let theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      root.setAttribute('data-theme', theme);
+
+      function renderThemeIcon(mode) {
+        toggle.innerHTML = mode === 'dark'
+          ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>'
+          : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+        toggle.setAttribute('aria-label', 'Switch to ' + (mode === 'dark' ? 'light' : 'dark') + ' mode');
+      }
+      renderThemeIcon(theme);
+      toggle.addEventListener('click', function () {
+        theme = theme === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', theme);
+        renderThemeIcon(theme);
+      });
+
+      const reveals = document.querySelectorAll('[data-reveal]');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
+      reveals.forEach((el) => observer.observe(el));
+
+      const header = document.querySelector('.header');
+      let lastScrollY = window.scrollY;
+      const sections = [...document.querySelectorAll('main section[id]')];
+      const links = [...document.querySelectorAll('.nav-links a')];
+
+      function setActiveLink() {
+        const scrollPoint = window.scrollY + 120;
+        let current = sections[0]?.id;
+        sections.forEach((section) => {
+          if (scrollPoint >= section.offsetTop) current = section.id;
+        });
+        links.forEach((link) => {
+          const isActive = link.getAttribute('href') === '#' + current;
+          link.classList.toggle('is-active', isActive);
+        });
+      }
+
+      function handleHeader() {
+        const currentScrollY = window.scrollY;
+        header.classList.toggle('header--scrolled', currentScrollY > 10);
+        if (currentScrollY > lastScrollY && currentScrollY > 160) {
+          header.classList.add('header--hidden');
+        } else {
+          header.classList.remove('header--hidden');
+        }
+        lastScrollY = currentScrollY;
+        setActiveLink();
+      }
+
+      handleHeader();
+      window.addEventListener('scroll', handleHeader, { passive: true });
+      window.addEventListener('resize', setActiveLink);
+    })();
+  </script>
+</body>
+</html>
